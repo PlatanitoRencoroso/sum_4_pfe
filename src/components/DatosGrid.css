@@ -1,0 +1,31 @@
+/* Cuadrícula responsiva de personajes */
+.datos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  padding: 0 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 640px) {
+  .datos-grid {
+    grid-template-columns: 1fr;
+    padding: 0 1rem;
+    gap: 1rem;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 960px) {
+  .datos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.datos-grid-empty {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  font-family: var(--font-heading);
+}

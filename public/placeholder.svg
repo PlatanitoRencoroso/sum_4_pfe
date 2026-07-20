@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="400" viewBox="0 0 300 400">
+  <rect width="300" height="400" fill="#1a1a2e"/>
+  <text x="150" y="190" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#e94560">Sin</text>
+  <text x="150" y="215" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#e94560">Imagen</text>
+</svg>

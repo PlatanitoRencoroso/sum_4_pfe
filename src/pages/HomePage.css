@@ -1,0 +1,124 @@
+/* Página principal */
+.home-page {
+  padding-top: 1rem;
+  padding-bottom: 3rem;
+}
+
+/* Pestañas */
+.home-tabs {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+  padding: 0 1.5rem;
+}
+
+.home-tab {
+  padding: 0.6rem 1.5rem;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  color: var(--text-muted);
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.home-tab:hover {
+  border-color: var(--accent);
+  color: var(--text-heading);
+}
+
+.home-tab.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  box-shadow: 0 0 16px rgba(233, 69, 96, 0.3);
+}
+
+/* Paginación */
+.home-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding: 1rem;
+}
+
+.home-page-btn {
+  padding: 0.5rem 1.2rem;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  color: var(--text-heading);
+  border-radius: 8px;
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.home-page-btn:hover:not(:disabled) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.home-page-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.home-page-info {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-family: var(--font-heading);
+}
+
+/* Estado de error */
+.home-error {
+  text-align: center;
+  padding: 4rem 2rem;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.home-error-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.home-error h2 {
+  margin: 0 0 0.8rem;
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  color: var(--text-heading);
+}
+
+.home-error p {
+  margin: 0 0 1.5rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.home-error-retry {
+  padding: 0.6rem 1.5rem;
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  color: #fff;
+  border-radius: 8px;
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.home-error-retry:hover {
+  box-shadow: 0 0 16px rgba(233, 69, 96, 0.4);
+}

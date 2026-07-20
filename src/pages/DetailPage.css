@@ -1,0 +1,49 @@
+/* Página de detalle */
+.detail-page {
+  min-height: 60vh;
+}
+
+.detail-error {
+  text-align: center;
+  padding: 4rem 2rem;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.detail-error-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.detail-error h2 {
+  margin: 0 0 0.8rem;
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  color: var(--text-heading);
+}
+
+.detail-error p {
+  margin: 0 0 1.5rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.detail-error-back {
+  padding: 0.6rem 1.5rem;
+  background: var(--card-bg);
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  border-radius: 8px;
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.detail-error-back:hover {
+  background: var(--accent);
+  color: #fff;
+}

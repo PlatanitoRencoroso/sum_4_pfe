@@ -1,0 +1,152 @@
+/* ===========================================
+   Death Note App — Estilos Globales
+   Tema gótico con colores oscuros y acentos rojos
+   =========================================== */
+
+/* Fuentes de Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ===========================================
+   Variables de tema — Modo oscuro (default)
+   =========================================== */
+:root {
+  /* Paleta de colores principal */
+  --bg-primary: #0a0a0f;
+  --bg-secondary: #12121a;
+  --accent: #e94560;
+  --accent-secondary: #c23152;
+  --accent-glow: rgba(233, 69, 96, 0.15);
+
+  /* Superficies */
+  --card-bg: #161622;
+  --card-border: #1e1e30;
+  --header-bg: rgba(10, 10, 15, 0.92);
+  --tag-bg: rgba(233, 69, 96, 0.08);
+
+  /* Texto */
+  --text-heading: #f0e6d6;
+  --text-body: #b0a899;
+  --text-muted: #6a6275;
+
+  /* Sombras */
+  --shadow-color: rgba(0, 0, 0, 0.4);
+
+  /* Fuentes */
+  --font-heading: 'Cinzel', 'Georgia', serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text-body);
+  background: var(--bg-primary);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===========================================
+   Variables de tema — Modo claro
+   =========================================== */
+[data-theme="light"] {
+  --bg-primary: #f5f0eb;
+  --bg-secondary: #efe8e0;
+  --accent: #c23152;
+  --accent-secondary: #a02845;
+  --accent-glow: rgba(194, 49, 82, 0.1);
+
+  --card-bg: #ffffff;
+  --card-border: #d8d0c8;
+  --header-bg: rgba(245, 240, 235, 0.95);
+  --tag-bg: rgba(194, 49, 82, 0.06);
+
+  --text-heading: #1a1a2e;
+  --text-body: #3d3548;
+  --text-muted: #8a7e92;
+
+  --shadow-color: rgba(0, 0, 0, 0.08);
+}
+
+/* ===========================================
+   Reset y estilos base
+   =========================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-primary);
+  color: var(--text-body);
+  font-family: var(--font-body);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Elementos base */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--text-heading);
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+button {
+  font-family: var(--font-body);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Scrollbar personalizada */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--card-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+/* Selección de texto */
+::selection {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* ===========================================
+   Utilidades de transición de tema
+   =========================================== */
+html {
+  transition: background-color 0.3s ease;
+}
+
+/* Efecto de línea decorativa superior */
+body::before {
+  content: '';
+  display: block;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+}
